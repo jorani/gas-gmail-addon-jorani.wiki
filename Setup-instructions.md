@@ -28,9 +28,9 @@ Deployment instructions:
  
 Authorizations:
 
- a. GMail will ask a lot of permission (User storage, fetch external
+ 1. GMail will ask a lot of permission (User storage, fetch external
     API, read the content of the current email, etc.).
- b. Then user will be prompted its Jorani login and passowrd the first
-    time. 
+ 2. Then user will be prompted its Jorani login and passowrd the first
+    time.
 
 
